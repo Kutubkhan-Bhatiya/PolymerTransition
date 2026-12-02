@@ -50,6 +50,7 @@ The FJC and Kremer–Grest scripts compare simulation measurements with ideal-ch
 │   ├── CTGt.py
 │   ├── coil_to_globule_professional.png
 │   └── coil_to_globule_3d_professional.png
+├── phase.py
 └── README.md
 ```
 
